@@ -1,0 +1,12 @@
+*
+!Model/
+!Model/**
+!Model 2/
+!Model 2/**
+!Model 3/
+!Model 3/**
+!Model 4/
+!Model 4/**
+!README.md
+!logo.jpeg
+!.gitignore
