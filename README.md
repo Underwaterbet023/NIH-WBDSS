@@ -131,7 +131,7 @@
 <a id="what-is-wbdss"></a>
 # 🌍 What is WBDSS?
 
-**WBDSS (Waeb Based Groundwater Decision Support System)** is an integrated scientific intelligence platform designed to ingest, harmonize, analyze, and forecast multi-source hydrological, climatic, and geospatial data.
+**WBDSS (Web Based Groundwater Decision Support System)** is an integrated scientific intelligence platform designed to ingest, harmonize, analyze, and forecast multi-source hydrological, climatic, and geospatial data.
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
