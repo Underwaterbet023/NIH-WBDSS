@@ -135,7 +135,7 @@
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
-│                               GDSS UNIFIED ECOSYSTEM                                 │
+│                               WBDSS UNIFIED ECOSYSTEM                                 │
 ├────────────────────┬────────────────────┬─────────────────────┬────────────────────────┤
 │ 🛰️ Satellite & RS  │ 🌦️ Climate & Weather│ 💧 Groundwater Obs  │ 📡 IoT Edge Telemetry  │
 │ Landsat / Sentinel │ Precipitation / ET │ Borewell Piezometer │ 4–20 mA / RS485 Sensors │
